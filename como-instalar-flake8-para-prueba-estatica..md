@@ -1,4 +1,4 @@
-Welcome to the PP2_MODELO wiki!
+
 como instalar flake8 para prueba estatica.
 1. Abrir directorio del proyecto.
 2. Abrir una terminal (cmd o powershell)
