@@ -4,7 +4,7 @@ Como **INSTALAR** flake8 para prueba estática.
 2. Abrir una terminal cmd o powershell (desde el mismo Vsc se puede hacer) 
 3. En el directorio (carpeta abierta del punto 1) instalar flake8 con el siguiente comando: 
 
-**python -m pip install flake8 **
+**python -m pip install flake8**
 
 
 Para **EJECUTAR** flake8 en un archivo específico y **GUARDAR** el registro en un archivo llamado "resultados.txt" en un entorno Windows
